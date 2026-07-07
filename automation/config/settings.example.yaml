@@ -1,0 +1,13 @@
+app:
+  executable_path: C:/Program Files/DriverLife/DriverLife.exe
+  backend: uia
+  main_window_title: 驱动人生10
+
+timeouts:
+  default_seconds: 10
+  long_task_seconds: 120
+
+data:
+  software_category_name: 装机必备
+  software_name: WPS Office
+  driver_scan_entry: 立即扫描

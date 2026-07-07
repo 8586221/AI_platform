@@ -1,0 +1,60 @@
+app:
+  installer_executable: M:/WorkSpace/qdrs/qdrs10/安装包/DriveTheLife_1111_10_2_57_120.exe
+  main_executable: C:/Program Files (x86)/DTLSoft/DriveTheLife/DriverTheLife.exe
+  uninstaller_executable: C:/Program Files (x86)/DTLSoft/DriveTheLife/Uninstall.exe
+  silent_argument: -Silent
+  default_install_dir: C:/Program Files (x86)/DTLSoft/DriveTheLife
+
+windows:
+  main:
+    title: DriverTheLife
+    class_name: DriverTheLife10MainWndCls
+  installer:
+    title: 驱动人生
+    class_name: DriverTheLifeInstUIWndCls
+  uninstall:
+    title: 驱动人生
+    class_name: DriverTheLifeUnInstUIWndCls
+  force_uninstall_dialog:
+    title: 强制卸载
+    class_name: ""
+
+controls:
+  install_now: 立即安装
+  force_install_confirm: 确定
+  start_now: 立即体验
+  diagnosis_now: 立即诊断
+  driver_management: 驱动管理
+  scan_now: 立即扫描
+  uninstall_now: 卸载
+  force_uninstall_confirm: 确定
+  farewell: 有缘再见
+
+fallback_clicks:
+  # 自绘安装器/卸载器优先使用窗口内像素坐标；若无像素坐标，可退回 x_ratio/y_ratio
+  install_now:
+    x: 300
+    y: 260
+  force_install_confirm:
+    x: 270
+    y: 280
+  start_now:
+    x: 300
+    y: 220
+  uninstall_now:
+    x: 400
+    y: 250
+  force_uninstall_confirm:
+    x: 260
+    y: 270
+  farewell:
+    x: 300
+    y: 250
+
+scan:
+  timeout_seconds: 600
+  complete_markers:
+    - 重新扫描
+    - 发现
+    - 扫描完成
+    - 你的驱动状态正常

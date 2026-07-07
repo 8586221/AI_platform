@@ -1,0 +1,1 @@
+"""Desktop automation support for QDRS10."""

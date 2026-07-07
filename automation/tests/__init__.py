@@ -1,0 +1,1 @@
+"""Tests for QDRS10 UI automation."""
